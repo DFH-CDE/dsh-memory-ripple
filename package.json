@@ -1,0 +1,16 @@
+{
+  "name": "dsh-memory-ripple",
+  "version": "0.1.0",
+  "description": "记忆涟漪：每轮按当前话题自动召回相关记忆，只注入未被常驻的记忆，供模型参考",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
